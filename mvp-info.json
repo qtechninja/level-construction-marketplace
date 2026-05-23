@@ -1,0 +1,19 @@
+{
+  "name": "Level — Construction Marketplace",
+  "slug": "level-construction-marketplace",
+  "created_at": "2026-05-23T07:07:28.016Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://level-construction-marketplace-web.onrender.com",
+    "backend_prod": "https://level-construction-marketplace-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
